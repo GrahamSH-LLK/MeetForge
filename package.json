@@ -40,7 +40,7 @@
     "@libsql/client": "^0.15.15",
     "@libsql/darwin-arm64": "^0.5.22",
     "@nuxt/ui": "^4.2.1",
-    "@pdfme/common": "^5.5.8",
+    "@pdfme/common": "^5.5.10",
     "@pdfme/generator": "^5.5.8",
     "@tailwindcss/vite": "^4.1.18",
     "better-sqlite3": "^12.5.0",
