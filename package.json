@@ -31,7 +31,7 @@
     "@types/node": "^25.0.3",
     "@vitejs/plugin-vue": "^6.0.3",
     "drizzle-kit": "^0.31.8",
-    "electron": "39.2.7",
+    "electron": "39.8.3",
     "typescript": "^5.9.3",
     "vite": "^5.4.21",
     "vite-plugin-native": "^2.2.2"
