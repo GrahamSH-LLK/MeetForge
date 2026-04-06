@@ -33,7 +33,7 @@
     "drizzle-kit": "^0.31.8",
     "electron": "39.2.7",
     "typescript": "^5.9.3",
-    "vite": "^5.4.21",
+    "vite": "^6.4.2",
     "vite-plugin-native": "^2.2.2"
   },
   "dependencies": {
